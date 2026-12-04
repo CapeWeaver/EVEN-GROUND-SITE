@@ -1,0 +1,179 @@
+{
+  "_source": "Clem campaign feedback /Mailer #5 Kgololo (2026-12-03).md (Clem's Mailer #5, team Drive, last edited 2026-12-03; the .docx beside it). As packaged in campaign-2026/stories/lesego/STORY.md §2. Copy verbatim (her straight quote marks, set curly on render); build.py checks every line. Her Drive file has comments the docx doesn't carry: read them before release.",
+  "slug": "lesego",
+  "name": "Lesego",
+  "partner": "Kgololo Academy",
+  "partner_page": "/project-kgololo.html",
+  "release": "2026-12-07",
+  "release_label": "December 7, 2026",
+  "published": true,
+  "linked": false,
+  "_published_note": "Franc, 2026-12-04: live unlisted (up by URL, card 'Coming soon', no pill) ahead of Mailer 5 (Dec 7). Decided 2026-12-03: class photo IMG_1449, uncle photo AMK00169 cropped. Hero AMK00431, slides 7 to 9 (her friends) and slide 2 (the T-shirt) go public with this release on Franc's word.",
+  "photos_dir": "campaign-2026/source-photos/kgololo-2026-12-essay",
+  "hero": {
+    "photo": "KGOLOLO-2026_AMK00431.jpg",
+    "alt": "Lesego smiles at her desk at Kgololo Academy, hands clasped.",
+    "position": "62% 30%",
+    "_note": "Mailer 5's hero, the email session's pick for Clem's '[HERO IMAGE: Lesego at Kgololo]'; awaits Franc's yes. Alt text is Mailer 5's, without the headline it opens with."
+  },
+  "headline": "Everyone deserves someone in their corner",
+  "eyebrow": "Kgololo Academy",
+  "before_slider": [
+    {
+      "lead": "In Alexandra township, fewer than 30% of students finishing high school earn a pass good enough for university. A few kilometers away, inJohannesburg's wealthier suburbs, it's 99%.",
+      "flag": "No source given for the 30% / 99% figures (STORY.md §4)"
+    },
+    {
+      "p": "Our partner Kgololo Academy is working to change that. It's a low-fee independent primary school that brings a world-class education to the heart of Alexandra, one of Johannesburg's oldest and poorest townships, so children don't have to leave their community to get one. Lesego is one of its students."
+    },
+    {
+      "p": "She is in seventh grade, her last year at Kgololo. Ask her what she wants to be and she doesn't hesitate: a criminal defense lawyer. Some people are wrongly accused, she explains. Others did do something wrong. \"But both ways they need justice, and they also have rights, so they need someone to protect them.\""
+    },
+    {
+      "p": "That didn't happen by accident. Kgololo has been part of her life since kindergarten. When she spent a couple of years at another school, she noticed she was struggling with English, and she chose to come back. \"I knew it could give me the best education.\""
+    },
+    {
+      "p": "After Lesego lost her mother, her uncle Simon took over raising her. Changing schools, he says, was \"not an option.\" At Kgololo, \"they give their attention to the kid.\""
+    }
+  ],
+  "slides_dir": "campaign-2026/stories/lesego/photos",
+  "_slides_note": "Captions and alt text are Clem's, verbatim from slides_source (trailing spaces trimmed). Photos: Franc's edit in photos_dir, mapped slide by slide per campaign-2026/stories/lesego/STORY.md §3 (camera numbers from the Drive files' metadata).",
+  "slides": [
+    {
+      "photo": "KGOLOLO-2026_IMG_1156.jpg",
+      "alt": "Lesego sits on the edge of her bed in her school uniform, smiling at the camera as she gets ready for the day.",
+      "status": "approved",
+      "caption": "Every school day starts the same way. Lesego gets ready in her uniform, and says goodbye to Kitty, the cat, and to her uncle, Simon",
+      "note": "Clem's carousel (2026-12-03), sheet file LESEGO HOME_MMM_JPEG-2.jpg, slide 1. Clem's sheet: no full stop at the end; alt text describes her on the bed, check against the frame. Names her uncle, Simon."
+    },
+    {
+      "photo": "KGOLOLO-2026_IMG_1336.jpg",
+      "alt": "Seen from behind, Lesego waves goodbye in the street to her uncle, who waves back from his doorstep.",
+      "status": "approved",
+      "caption": "Her uncle waves her off. He has raised her, and for him, choosing the right school was never up for debate.",
+      "note": "Clem's carousel (2026-12-03), sheet file LESEGO HOME_MMM_JPEG-11.jpg, slide 2"
+    },
+    {
+      "photo": "KGOLOLO-2026_IMG_1376.jpg",
+      "alt": "Lesego walks down her street in Alexandra with her backpack on, in profile and lost in thought.",
+      "status": "approved",
+      "caption": "Then she heads off to Kgololo Academy, backpack on, a seventh grader at the end of her last year there.",
+      "note": "Clem's carousel (2026-12-03), sheet file LESEGO HOME_MMM_JPEG-14.jpg, slide 3"
+    },
+    {
+      "photo": "KGOLOLO-2026_AMK00420.jpg",
+      "alt": "Lesego stands in her classroom in school uniform, with posters on the walls and light from a window behind her.",
+      "status": "approved",
+      "caption": "At school, the day starts with reading and a morning greeting. In seventh grade, she says, \"we're considered as leaders.\"",
+      "note": "Clem's carousel (2026-12-03), sheet file LESEGO AT SCHOOL_AM_JPEG-14.jpg, slide 4. Quote not yet checked against a transcript."
+    },
+    {
+      "photo": "KGOLOLO-2026_AMK00428.jpg",
+      "alt": "Close-up of Lesego sitting at her desk, hands clasped, with a warm smile.",
+      "status": "approved",
+      "caption": "Math is her favorite. \"Having difficulty in a subject is the fun way I deal with it.\" She's made the honor roll.",
+      "note": "Clem's carousel (2026-12-03), sheet file LESEGO AT SCHOOL_AM_JPEG-18.jpg, slide 5"
+    },
+    {
+      "photo": "KGOLOLO-2026_AMK00417.jpg",
+      "alt": "Lesego stands in the school library, leaning on a desk, with book bins on the shelves behind her.",
+      "status": "approved",
+      "caption": "Reading time, study time, and a law and debating program run with university students. \"Sometimes it's not good to study alone.\"",
+      "note": "Clem's carousel (2026-12-03), sheet file LESEGO AT SCHOOL_AM_JPEG-12.jpg, slide 6. Quote not yet checked against a transcript."
+    },
+    {
+      "photo": "KGOLOLO-2026_AMK00437.jpg",
+      "alt": "Lesego chats with two friends on the school steps, leaning on the railing.",
+      "status": "approved",
+      "caption": "Recess means catching up with her two best friends.",
+      "note": "Clem's carousel (2026-12-03), sheet file LESEGO WITH FRIENDS_AM_JPEG.jpg, slide 7. Shows her two friends' faces: needs Franc's yes before public."
+    },
+    {
+      "photo": "KGOLOLO-2026_AMK00447.jpg",
+      "alt": "A wide shot of Lesego and two friends outside a classroom door, with the Kgololo sign behind them.",
+      "status": "approved",
+      "caption": "Outside the classroom door, with her closest friends.",
+      "note": "Clem's carousel (2026-12-03), sheet file LESEGO WITH FRIENDS_AM_JPEG-3.jpg, slide 8. Shows her two friends' faces: needs Franc's yes before public."
+    },
+    {
+      "photo": "KGOLOLO-2026_AMK00442.jpg",
+      "alt": "Lesego and two friends sit side by side on the steps, laughing.",
+      "status": "approved",
+      "caption": "And sometimes the best part of the day is just laughing together.",
+      "note": "Clem's carousel (2026-12-03), sheet file LESEGO WITH FRIENDS_AM_JPEG-2.jpg, slide 9. Shows her two friends' faces: needs Franc's yes before public. Alt text to check against the frame."
+    },
+    {
+      "photo": "KGOLOLO-2026_IMG_1493.jpg",
+      "alt": "Lesego smiles over her shoulder in the school library, under a sign reading \"Welcome to our library.\"",
+      "status": "approved",
+      "caption": "\"I'm feeling nervous, and I'm excited that I'm just stepping into another level.\" Next year, Lesego starts high school.",
+      "note": "Clem's carousel (2026-12-03), sheet file LESEGO ROAD & SCHOOL_MMM_JPEG-12.jpg, slide 10"
+    }
+  ],
+  "after_slider": [
+    {
+      "p": "Today Lesego is one of the seventh-grade leaders and has made the honor roll. Her favorite subject is math, because \"having difficulty in a subject is the fun way I deal with it.\" In a law and debating program, university students teach her about South Africa's Constitution, its history before 1994, and the rights people hold today. Debating, she says, is something she will need in her career."
+    },
+    {
+      "p": "Next year, she starts high school."
+    },
+    {
+      "p": "\"I'm feeling nervous, and I'm excited that I'm just stepping into another level.\""
+    },
+    {
+      "display": "A world-class education, in the heart of Alexandra",
+      "scrib": "heart"
+    },
+    {
+      "p": "Kgololo opened in 2015 with one goal: that where a child is born shouldn't decide what they can become. Families contribute about half the cost of their children's education, and the school raises the rest from supporters, including Even Ground's donors. Most of its seventh graders go on to fully funded places at leading high schools."
+    },
+    {
+      "p": "Donations to Even Ground help fund community-centered programs like Kgololo's, so more children like Lesego can step into their next level ready."
+    }
+  ],
+  "slot_photo": {
+    "photo": "KGOLOLO-2026_IMG_1449.jpg",
+    "alt": "Lesego reads from a book in class while a teacher leans in beside her.",
+    "crop": [
+      0,
+      0,
+      2048,
+      1704
+    ],
+    "position": "50% 40%",
+    "_source": "Clem's '[IMAGE: Lesego in class or at the law and debating program]' slot. Franc, 2026-12-03 (via the email session): IMG_1449, not AMK00329, where a classmate's face was clear. Clem's alt ('Lesego taking part in a class debate') no longer fits; Mailer 5's candidate alt until Clem confirms. Cropped as Mailer 5, which keeps the classmates at the right edge out."
+  },
+  "lifted_photo": {
+    "photo": "KGOLOLO-2026_IMG_1618.jpg",
+    "alt": "Lesego smiles outside a classroom at Kgololo Academy, beside its blue-framed windows.",
+    "position": "50% 48%",
+    "_source": "Mailer 5's photo after the Kgololo section (alt text from Mailer 5)."
+  },
+  "donate_high": {
+    "label": "Donate now",
+    "show": false,
+    "_off": "As for Isenathi and Melokuhle: the green card is the only Donate."
+  },
+  "copy_source": "Clem campaign feedback /Mailer #5 Kgololo (2026-12-03).md",
+  "slides_source": "Clem campaign feedback /Mailer #5 Lesego carousel (2026-12-03).csv",
+  "ask": {
+    "heading": "Help more children like Lesego reach the next level.",
+    "button": "Donate now"
+  },
+  "corrections": {
+    "inJohannesburg's": "in Johannesburg's"
+  },
+  "_corrections_note": "Clem's docx runs two words together ('inJohannesburg's'); the space is restored after the verbatim check, as Mailer 5 does. No word changes.",
+  "intro_photo": {
+    "photo": "KGOLOLO-2026_AMK00169.jpg",
+    "alt": "Her uncle Simon straightens Lesego’s scarf at home, both smiling.",
+    "crop": [
+      0,
+      290,
+      2100,
+      1703
+    ],
+    "position": "50% 40%",
+    "_source": "Franc, 2026-12-03 (via the email session): AMK00169 replaces AMK00187 (his memorial T-shirt), after the paragraph about her uncle, as in Mailer 5. Cropped as Mailer 5 so the framed portrait of a woman on the wall (from about x 0.82) is cut from the file. Alt text is Mailer 5's."
+  }
+}
