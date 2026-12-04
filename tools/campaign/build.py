@@ -54,20 +54,25 @@ def us(x):
 
 
 # --- photos --------------------------------------------------------------
-def webp(src, dest_base, widths, quality=80):
-    """Write dest_base-<w>.webp for each width (the first is the plain name)."""
+def webp(src, dest_base, widths, quality=80, crop=None):
+    """Write dest_base-<w>.webp for each width (the first is the plain name).
+    crop [left, top, right, bottom] in source pixels cuts the photograph first, so
+    what lies outside it never reaches the site (Lesego's uncle, 2026-12-03: a
+    portrait on the wall stays out of the file, not just out of view)."""
     im = ImageOps.exif_transpose(Image.open(src)).convert('RGB')
+    if crop: im = im.crop(tuple(crop))
+    key = src + (f'#crop={list(crop)}' if crop else '')
     out = []
     for i, w in enumerate(widths):
         name = f'{dest_base}.webp' if i == 0 else f'{dest_base}-{w}.webp'
         path = os.path.join(SITE, name.lstrip('/'))
         tag = path + '.src'   # which photograph made this file; a new source rebuilds it
         if (not os.path.exists(path) or os.path.getmtime(path) < os.path.getmtime(src)
-                or not os.path.exists(tag) or open(tag).read() != src):
+                or not os.path.exists(tag) or open(tag).read() != key):
             os.makedirs(os.path.dirname(path), exist_ok=True)
             r = im.copy(); r.thumbnail((w, w * 2), Image.LANCZOS)
             r.save(path, 'WEBP', quality=quality, method=6)
-            open(tag, 'w').write(src)
+            open(tag, 'w').write(key)
         out.append((name, min(w, im.size[0])))   # a smaller photograph is never upscaled; say its real width
     return out, im.size
 
@@ -385,7 +390,7 @@ def build_story(s, campaign):
     def print_figure(ph):
         """A landscape print across the reading column, the site's contact light."""
         # A print may name its own folder ("dir", from EG), e.g. a carousel frame.
-        v, _ = webp(os.path.join(os.path.join(EG, ph['dir']) if ph.get('dir') else pdir, ph['photo']), f'{base}/{os.path.splitext(ph["photo"])[0]}', [1600, 800])
+        v, _ = webp(os.path.join(os.path.join(EG, ph['dir']) if ph.get('dir') else pdir, ph['photo']), f'{base}/{os.path.splitext(ph["photo"])[0]}', [1600, 800], crop=ph.get('crop'))
         return (f'<figure class="cstory-print"><img src="{v[0][0]}" srcset="{srcset(v)}" sizes="(min-width: 960px) 50rem, 92vw" '
                 f'alt="{E(us(ph["alt"]))}" loading="lazy" decoding="async" draggable="false" style="object-position:{ph.get("position", "50% 40%")}"></figure>')
 
@@ -429,6 +434,7 @@ def build_story(s, campaign):
           {blocks(s['before_slider'][:2])}
           {f'<div class="g-rail" style="--rail-row: 1 / span 2">{high}</div>' if high else ''}
           {blocks(s['before_slider'][2:])}
+          {print_figure(s['intro_photo']) if s.get('intro_photo') else ''}
       </div>
     </section>
 
@@ -546,9 +552,9 @@ def preflight(campaign, stories):
         sdir = os.path.join(EG, s.get('slides_dir', s['photos_dir']))
         photos += [os.path.join(sdir, sl['photo']) for sl in s['slides']]
         photos += [os.path.join(pdir, x) for x in [s['hero']['photo']]
-                   + [s[k]['photo'] for k in ('lifted_photo', 'slot_photo') if s.get(k) and not s[k].get('dir')]
+                   + [s[k]['photo'] for k in ('lifted_photo', 'slot_photo', 'intro_photo') if s.get(k) and not s[k].get('dir')]
                   + ([s['secondary']['photo']['photo']] if (s.get('secondary') or {}).get('photo') else [])]
-        photos += [os.path.join(EG, s[k]['dir'], s[k]['photo']) for k in ('lifted_photo', 'slot_photo') if s.get(k) and s[k].get('dir')]
+        photos += [os.path.join(EG, s[k]['dir'], s[k]['photo']) for k in ('lifted_photo', 'slot_photo', 'intro_photo') if s.get(k) and s[k].get('dir')]
     for ph in photos:
         if any(r in ph for r in RETIRED): sys.exit(f'refused: {ph} is a retired photo (even-ground/CLAUDE.md)')
         if not os.path.exists(ph): sys.exit(f'refused: photograph missing: {ph}')

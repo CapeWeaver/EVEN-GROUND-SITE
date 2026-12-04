@@ -18,13 +18,16 @@ STATUS = {'approved': 'Approved', 'candidate': 'Candidate', 'translation': 'Need
 
 
 def main(slug):
-    s = json.load(open(os.path.join(HERE, 'stories', f'{slug}.json')))
+    path = os.path.join(HERE, 'stories', f'{slug}.json')
+    if not os.path.exists(path):   # a carousel can come before its story copy (Lesego, 2026-12-03)
+        path = os.path.join(HERE, 'drafts', f'{slug}.json')
+    s = json.load(open(path))
     out = os.path.join(EG, 'campaign-2026', 'website', slug, 'carousel')
     os.makedirs(out, exist_ok=True)
     for f in os.listdir(out):
         if f.endswith('.jpg'): os.remove(os.path.join(out, f))
     pdir = os.path.join(EG, s.get('slides_dir', s['photos_dir']))
-    thumbs, rows = [], []
+    thumbs, rows, done = [], [], []
     for i, sl in enumerate(s['slides'], 1):
         im = ImageOps.exif_transpose(Image.open(os.path.join(pdir, sl['photo']))).convert('RGB')
         im.thumbnail((2560, 2560), Image.LANCZOS)
@@ -34,6 +37,7 @@ def main(slug):
         words = sl['caption'] or ''
         for a, b in (s.get('corrections') or {}).items(): words = words.replace(a, b)   # Franc's declared corrections, as on the page
         rows.append(f'| {i} | `{name}` | {sl["alt"]} | {STATUS[sl["status"]]} | {words} | {sl.get("note", "")} | |')
+        done.append(f'| {i} | `{name}` | {words} | {sl["alt"]} | {sl.get("note", "").split(". ")[0]} |')
 
     # The order sheet: four across, each frame numbered as on the site.
     cols = 4; pad = 24; cell = 480; lab = 44
@@ -47,6 +51,22 @@ def main(slug):
         sheet.paste(t, (x, y + lab))
         d.text((x, y + 4), f'{k + 1:02d}  {s["slides"][k]["photo"]}', fill=(26, 46, 74), font=font)
     sheet.save(os.path.join(out, '00-carousel-order.jpg'), quality=85)
+
+    if all(sl['status'] == 'approved' for sl in s['slides']):
+        # Every caption approved: the file is a reference for the comms team, not a request
+        # (email session for Franc, 2026-12-03).
+        md = f'''# {s["name"]}'s story page: the photo carousel
+
+The {n} photographs of the carousel on `evenground.org/campaign/{slug}/`, in carousel order,
+numbered as on the page, at 2560px, with the team's approved captions and alt text.
+`00-carousel-order.jpg` shows them all at once.
+
+| # | File | Caption | Alt text | Source |
+|---|---|---|---|---|
+''' + '\n'.join(done) + '\n'
+        open(os.path.join(out, 'CAPTIONS.md'), 'w').write(md)
+        print('wrote', os.path.relpath(out, EG), f'({n} photographs, all captions approved)')
+        return
 
     md = f'''# {s["name"]}'s story page: the photo carousel
 
