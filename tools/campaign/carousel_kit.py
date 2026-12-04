@@ -30,6 +30,7 @@ def main(slug):
     thumbs, rows, done = [], [], []
     for i, sl in enumerate(s['slides'], 1):
         im = ImageOps.exif_transpose(Image.open(os.path.join(pdir, sl['photo']))).convert('RGB')
+        if sl.get('crop'): im = im.crop(tuple(sl['crop']))   # as on the page
         im.thumbnail((2560, 2560), Image.LANCZOS)
         name = sl['photo'] if sl['photo'][:3] == f'{i:02d}-' else f'{i:02d}-{sl["photo"]}'
         im.save(os.path.join(out, name), quality=90, optimize=True)

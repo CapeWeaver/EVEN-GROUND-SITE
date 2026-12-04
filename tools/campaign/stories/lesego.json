@@ -44,14 +44,26 @@
       "alt": "Lesego sits on the edge of her bed in her school uniform, smiling at the camera as she gets ready for the day.",
       "status": "approved",
       "caption": "Every school day starts the same way. Lesego gets ready in her uniform, and says goodbye to Kitty, the cat, and to her uncle, Simon",
-      "note": "Clem's carousel (2026-12-03), sheet file LESEGO HOME_MMM_JPEG-2.jpg, slide 1. Clem's sheet: no full stop at the end; alt text describes her on the bed, check against the frame. Names her uncle, Simon."
+      "note": "Clem's carousel (2026-12-03), sheet file LESEGO HOME_MMM_JPEG-2.jpg, slide 1. Clem's sheet: no full stop at the end; alt text describes her on the bed, check against the frame. Names her uncle, Simon.",
+      "crop": [
+        0,
+        333,
+        1704,
+        1469
+      ]
     },
     {
       "photo": "KGOLOLO-2026_IMG_1336.jpg",
       "alt": "Seen from behind, Lesego waves goodbye in the street to her uncle, who waves back from his doorstep.",
       "status": "approved",
       "caption": "Her uncle waves her off. He has raised her, and for him, choosing the right school was never up for debate.",
-      "note": "Clem's carousel (2026-12-03), sheet file LESEGO HOME_MMM_JPEG-11.jpg, slide 2"
+      "note": "Clem's carousel (2026-12-03), sheet file LESEGO HOME_MMM_JPEG-11.jpg, slide 2",
+      "crop": [
+        0,
+        512,
+        1704,
+        1648
+      ]
     },
     {
       "photo": "KGOLOLO-2026_IMG_1376.jpg",
@@ -65,28 +77,52 @@
       "alt": "Lesego stands in her classroom in school uniform, with posters on the walls and light from a window behind her.",
       "status": "approved",
       "caption": "At school, the day starts with reading and a morning greeting. In seventh grade, she says, \"we're considered as leaders.\"",
-      "note": "Clem's carousel (2026-12-03), sheet file LESEGO AT SCHOOL_AM_JPEG-14.jpg, slide 4. Quote not yet checked against a transcript."
+      "note": "Clem's carousel (2026-12-03), sheet file LESEGO AT SCHOOL_AM_JPEG-14.jpg, slide 4. Quote not yet checked against a transcript.",
+      "crop": [
+        0,
+        666,
+        1703,
+        1801
+      ]
     },
     {
       "photo": "KGOLOLO-2026_AMK00428.jpg",
       "alt": "Close-up of Lesego sitting at her desk, hands clasped, with a warm smile.",
       "status": "approved",
       "caption": "Math is her favorite. \"Having difficulty in a subject is the fun way I deal with it.\" She's made the honor roll.",
-      "note": "Clem's carousel (2026-12-03), sheet file LESEGO AT SCHOOL_AM_JPEG-18.jpg, slide 5"
+      "note": "Clem's carousel (2026-12-03), sheet file LESEGO AT SCHOOL_AM_JPEG-18.jpg, slide 5",
+      "crop": [
+        0,
+        384,
+        1703,
+        1519
+      ]
     },
     {
       "photo": "KGOLOLO-2026_AMK00417.jpg",
       "alt": "Lesego stands in the school library, leaning on a desk, with book bins on the shelves behind her.",
       "status": "approved",
       "caption": "Reading time, study time, and a law and debating program run with university students. \"Sometimes it's not good to study alone.\"",
-      "note": "Clem's carousel (2026-12-03), sheet file LESEGO AT SCHOOL_AM_JPEG-12.jpg, slide 6. Quote not yet checked against a transcript."
+      "note": "Clem's carousel (2026-12-03), sheet file LESEGO AT SCHOOL_AM_JPEG-12.jpg, slide 6. Quote not yet checked against a transcript.",
+      "crop": [
+        0,
+        461,
+        1703,
+        1596
+      ]
     },
     {
       "photo": "KGOLOLO-2026_AMK00437.jpg",
       "alt": "Lesego chats with two friends on the school steps, leaning on the railing.",
       "status": "approved",
       "caption": "Recess means catching up with her two best friends.",
-      "note": "Clem's carousel (2026-12-03), sheet file LESEGO WITH FRIENDS_AM_JPEG.jpg, slide 7. Shows her two friends' faces: needs Franc's yes before public."
+      "note": "Clem's carousel (2026-12-03), sheet file LESEGO WITH FRIENDS_AM_JPEG.jpg, slide 7. Shows her two friends' faces: needs Franc's yes before public.",
+      "crop": [
+        0,
+        512,
+        1703,
+        1647
+      ]
     },
     {
       "photo": "KGOLOLO-2026_AMK00447.jpg",
@@ -100,14 +136,26 @@
       "alt": "Lesego and two friends sit side by side on the steps, laughing.",
       "status": "approved",
       "caption": "And sometimes the best part of the day is just laughing together.",
-      "note": "Clem's carousel (2026-12-03), sheet file LESEGO WITH FRIENDS_AM_JPEG-2.jpg, slide 9. Shows her two friends' faces: needs Franc's yes before public. Alt text to check against the frame."
+      "note": "Clem's carousel (2026-12-03), sheet file LESEGO WITH FRIENDS_AM_JPEG-2.jpg, slide 9. Shows her two friends' faces: needs Franc's yes before public. Alt text to check against the frame.",
+      "crop": [
+        0,
+        109,
+        2560,
+        1816
+      ]
     },
     {
       "photo": "KGOLOLO-2026_IMG_1493.jpg",
       "alt": "Lesego smiles over her shoulder in the school library, under a sign reading \"Welcome to our library.\"",
       "status": "approved",
       "caption": "\"I'm feeling nervous, and I'm excited that I'm just stepping into another level.\" Next year, Lesego starts high school.",
-      "note": "Clem's carousel (2026-12-03), sheet file LESEGO ROAD & SCHOOL_MMM_JPEG-12.jpg, slide 10"
+      "note": "Clem's carousel (2026-12-03), sheet file LESEGO ROAD & SCHOOL_MMM_JPEG-12.jpg, slide 10",
+      "crop": [
+        0,
+        563,
+        1704,
+        1699
+      ]
     }
   ],
   "after_slider": [
@@ -175,5 +223,6 @@
     ],
     "position": "50% 40%",
     "_source": "Franc, 2026-12-03 (via the email session): AMK00169 replaces AMK00187 (his memorial T-shirt), after the paragraph about her uncle, as in Mailer 5. Cropped as Mailer 5 so the framed portrait of a woman on the wall (from about x 0.82) is cut from the file. Alt text is Mailer 5's."
-  }
+  },
+  "_slides_crop_note": "Franc, 2026-12-04: every carousel frame landscape (3:2). Portrait frames cropped from his 2:3 exports, placed by eye for the face and the moment; slides 3 and 8 are 3:2 already; slide 9 loses a strip of the windows above."
 }

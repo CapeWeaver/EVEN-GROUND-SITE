@@ -371,7 +371,7 @@ def build_story(s, campaign):
     shown = [sl for sl in s['slides']]
     sdir = os.path.join(EG, s.get('slides_dir', s['photos_dir']))
     for i, sl in enumerate(shown, 1):
-        v, (w, h) = webp(os.path.join(sdir, sl['photo']), f'{base}/{os.path.splitext(sl["photo"])[0]}', [1600, 800])
+        v, (w, h) = webp(os.path.join(sdir, sl['photo']), f'{base}/{os.path.splitext(sl["photo"])[0]}', [1600, 800], crop=sl.get('crop'))
         st = sl['status']
         if st == 'approved':
             cap = f'<figcaption class="cstory-slide__caption">{esc(us(smart(sl["caption"])))}</figcaption>'
@@ -433,8 +433,7 @@ def build_story(s, campaign):
       <div class="cgrid cgrid--text cstory-text cstory-centred reveal">
           {blocks(s['before_slider'][:2])}
           {f'<div class="g-rail" style="--rail-row: 1 / span 2">{high}</div>' if high else ''}
-          {blocks(s['before_slider'][2:])}
-          {print_figure(s['intro_photo']) if s.get('intro_photo') else ''}
+          {blocks(s['before_slider'][2:])}{chr(10) + ' ' * 10 + print_figure(s['intro_photo']) if s.get('intro_photo') else ''}
       </div>
     </section>
 
