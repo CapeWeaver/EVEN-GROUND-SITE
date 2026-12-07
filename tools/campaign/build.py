@@ -657,7 +657,8 @@ def build_landing(campaign, built):
             ph = f'<div class="ccard__photo ccard__photo--pending">{pending}</div>'
         else:
             if any(r in src for r in RETIRED): sys.exit(f"refused: {src} is retired")
-            v, _ = webp(src, f'/images/stories/2026/card-{bid.split("_")[1]}', [1200, 800])
+            # Named by photograph, so a new card photo is a new URL (images are cached a week).
+            v, _ = webp(src, f'/images/stories/2026/card-{bid.split("_")[1]}-{os.path.splitext(os.path.basename(src))[0]}', [1200, 800])
             cx, cy = m.get('center', [0.5, 0.4])
             ph = (f'<div class="ccard__photo"><img src="{v[0][0]}" srcset="{srcset(v)}" sizes="(min-width: 960px) 26rem, 92vw" '
                   f'alt="{E(un(m["alt"]))}" loading="lazy" decoding="async" draggable="false" style="object-position:{cx*100:.0f}% {cy*100:.0f}%"></div>')
